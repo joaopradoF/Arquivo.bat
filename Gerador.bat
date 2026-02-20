@@ -1,0 +1,27 @@
+echo off
+
+set /p nome=Digite o nome da pasta usada: 
+
+mkdir "%nome%"
+cd "%nome%"
+
+:: Criando estrutura ITAPETININGA
+mkdir "ITAPETININGA\SETORES\COMPRAS"
+mkdir "ITAPETININGA\SETORES\CONTABILIDADE"
+mkdir "ITAPETININGA\SETORES\FINANCEIRO"
+mkdir "ITAPETININGA\SETORES\FISCAL"
+mkdir "ITAPETININGA\SETORES\RH"
+mkdir "ITAPETININGA\SETORES\TI"
+mkdir "ITAPETININGA\SETORES\VENDAS"
+
+:: Criando estrutura TATUI
+mkdir "TATUI\SETORES\COMPRAS"
+mkdir "TATUI\SETORES\CONTABILIDADE"
+mkdir "TATUI\SETORES\FINANCEIRO"
+mkdir "TATUI\SETORES\FISCAL"
+mkdir "TATUI\SETORES\RH"
+mkdir "TATUI\SETORES\TI"
+mkdir "TATUI\SETORES\VENDAS"
+
+echo Estrutura criada com sucesso!
+pause
